@@ -54,4 +54,4 @@ with gr.Blocks(theme='soft', title="Định giá xe") as demo:
     dong.change(lambda x: gr.update(visible=(x == "Khác")), dong, dong_khac)
     btn.click(tinh_gia_chuan, [input_image, hang, hang_khac, dong, dong_khac, nam_sx, km, tinh_trang, phu_tung, khu_vuc], output)
 
-demo.launch()
+demo.launch(server_name="0.0.0.0", server_port=10000)
